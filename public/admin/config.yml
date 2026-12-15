@@ -4,7 +4,7 @@ backend:
   branch: main
   base_url: https://cms-auth.850502.xyz
   auth_endpoint: /auth2
-  app_id: 0v231i3jv5vx4E0ph6SK
+  app_id: Ov23li8Dsd7V3jsXawHw
   commit_messages:
     create: '新建文章 {{slug}}'
     update: '更新文章 {{slug}}'
