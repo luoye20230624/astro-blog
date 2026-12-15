@@ -3,7 +3,7 @@ backend:
   repo: luoye20230624/astro-blog
   branch: main
   base_url: https://cms-auth.850502.xyz
-  auth_endpoint: /auth
+  auth_endpoint: /auth2
   app_id: 0v231i3jv5vx4E0ph6SK
   commit_messages:
     create: '新建文章 {{slug}}'
