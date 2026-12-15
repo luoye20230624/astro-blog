@@ -1,0 +1,51 @@
+backend:
+  name: github
+  repo: luoye20230624/astro-blog
+  branch: main
+  base_url: https://cms-auth.850502.xyz
+  auth_endpoint: /auth
+  commit_messages:
+    create: '新建文章 {{slug}}'
+    update: '更新文章 {{slug}}'
+    delete: '删除文章 {{slug}}'
+
+site_url: https://blog.850502.xyz
+site_domain: blog.850502.xyz
+display_url: https://blog.850502.xyz
+
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  - name: blog
+    label: 文章
+    folder: src/content/blog
+    create: true
+    delete: true
+    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    summary: '{{title}} — {{pubDate}}'
+    fields:
+      - label: 标题
+        name: title
+        widget: string
+        required: true
+      - label: 描述
+        name: description
+        widget: text
+        required: true
+      - label: 发布日期
+        name: pubDate
+        widget: datetime
+        date_format: YYYY-MM-DD
+        time_format: false
+        required: true
+      - label: 更新日期
+        name: updatedDate
+        widget: datetime
+        date_format: YYYY-MM-DD
+        time_format: false
+        required: false
+      - label: 正文
+        name: body
+        widget: markdown
+        required: true
